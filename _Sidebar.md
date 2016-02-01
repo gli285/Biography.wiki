@@ -1,2 +1,2 @@
-1. January 31, 2016
+1. January 31, 2016  
 Create biography on GitHub.
